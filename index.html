@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad | AudioPago</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #F0F2F5;
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: #1C1E21;
+            line-height: 1.6;
+        }
+        .header-bg {
+            background: linear-gradient(135deg, #1877F2, #0d47a1);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .header-bg h1 {
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .content-card {
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            padding: 40px;
+            margin-top: -30px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #1877F2;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #E4E6EB;
+            padding-bottom: 8px;
+        }
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333333;
+            margin-top: 20px;
+        }
+        ul {
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight-box {
+            background-color: #E8F1FE;
+            border-left: 4px solid #1877F2;
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+        .footer-text {
+            text-align: center;
+            color: #8A8D91;
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+        }
+        a {
+            color: #1877F2;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-bg">
+        <div class="container">
+            <h1>Política de Privacidad de AudioPago</h1>
+            <p class="lead">Transparencia y seguridad para tus datos</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="content-card">
+                    <p class="text-muted text-end small"><strong>Última actualización:</strong> 18 de Marzo de 2026</p>
+
+                    <p>En <strong>LLTech</strong> ("nosotros", "nuestro"), desarrolladores de la aplicación móvil <strong>AudioPago</strong> ("la Aplicación"), estamos profundamente comprometidos con la protección de tu privacidad y la seguridad de tus datos. Esta Política de Privacidad explica de forma clara y transparente qué información recopilamos, cómo la utilizamos y qué control tienes sobre ella.</p>
+
+                    <h2>1. Permisos Sensibles y Cómo los Utilizamos</h2>
+                    <p>Para que AudioPago pueda cumplir con su función principal (leer en voz alta los pagos recibidos), la Aplicación solicita permisos especiales en tu dispositivo Android. <strong>No utilizamos estos permisos para espiarte ni para recopilar información personal ajena al propósito de la app.</strong></p>
+                    
+                    <h3>A. Acceso a Notificaciones (Notification Listener Service)</h3>
+                    <p>La Aplicación requiere el permiso de <strong>Acceso a Notificaciones</strong> para detectar cuándo recibes una transferencia en tus billeteras digitales. Funciona de la siguiente manera:</p>
+                    <ul>
+                        <li><strong>Filtrado Estricto:</strong> La Aplicación <em>solo</em> procesa notificaciones de aplicaciones financieras específicas (ej. Yape, Plin, BBVA, Scotiabank) y WhatsApp (solo si contienen el patrón monetario "S/").</li>
+                        <li><strong>Procesamiento en el Dispositivo:</strong> Las notificaciones son leídas localmente en tu teléfono. Extraemos el nombre del remitente y el monto exclusivamente para que el asistente de voz lo lea en voz alta.</li>
+                        <li><strong>Privacidad de Mensajes:</strong> Ignoramos y descartamos inmediatamente cualquier notificación, mensaje de texto o correo electrónico que no contenga información sobre un pago recibido.</li>
+                    </ul>
+
+                    <h3>B. Mostrar sobre otras aplicaciones (System Alert Window)</h3>
+                    <p>Utilizamos este permiso exclusivamente para mostrar el "Botón Flotante", un widget temporal que te permite ver el resumen de tus ventas del día mientras usas otras aplicaciones. Este widget no rastrea ni graba tu pantalla.</p>
+
+                    <h2>2. Información que Recopilamos y Transmitimos</h2>
+                    <p>AudioPago está diseñado para mantener la mayor parte de tu información de manera local. Sin embargo, para brindarte el servicio como software (SaaS), recopilamos la siguiente información técnica:</p>
+                    <ul>
+                        <li><strong>Datos del Dispositivo (Telemetría):</strong> Recopilamos un Identificador Único de Dispositivo (Device ID generado de forma anónima) y el modelo de tu teléfono (ej. "Samsung SM-A505"). Esto se utiliza únicamente para validar que tu licencia de uso esté activa en nuestros servidores.</li>
+                        <li><strong>Datos de Sincronización (Copia de Seguridad):</strong> Para que no pierdas tus estadísticas, la Aplicación sincroniza de forma segura con nuestros servidores el total recaudado del día y un resumen en texto de tu historial de pagos.</li>
+                    </ul>
+
+                    <div class="highlight-box">
+                        <strong>Lo que NUNCA recopilamos:</strong> AudioPago <strong>NO</strong> tiene acceso a tus aplicaciones bancarias. <strong>NUNCA</strong> te pedirá, leerá, ni almacenará tus contraseñas, claves, números de tarjeta de crédito, cuentas bancarias, ni códigos de seguridad. La app solo lee la notificación superficial que tu banco emite al celular.
+                    </div>
+
+                    <h2>3. Almacenamiento Local (Historial)</h2>
+                    <p>La Aplicación crea una base de datos interna y privada en tu dispositivo para mantener un historial organizado de tus ingresos diarios, semanales y mensuales. Esta información permanece en el almacenamiento seguro de Android y no es compartida con empresas de terceros, agencias de publicidad, ni intermediarios de datos (Data Brokers).</p>
+
+                    <h2>4. Servicios de Terceros</h2>
+                    <p>AudioPago depende de servicios proporcionados por terceros para funcionar correctamente:</p>
+                    <ul>
+                        <li><strong>Motor de Síntesis de Voz (Text-to-Speech):</strong> Utilizamos el motor de voz integrado de tu sistema operativo (generalmente proporcionado por Google, Samsung u otros fabricantes) para verbalizar las notificaciones.</li>
+                    </ul>
+                    <p><em>Aclaración legal:</em> <strong>LLTech y AudioPago NO están afiliados, patrocinados, autorizados ni respaldados por el Banco de Crédito del Perú (BCP/Yape), Interbank (Plin), Scotiabank, BBVA, ni Meta Platforms, Inc. (WhatsApp).</strong> Los nombres de estas aplicaciones se utilizan únicamente con fines descriptivos de compatibilidad técnica.</p>
+
+                    <h2>5. Seguridad de los Datos</h2>
+                    <p>Todas las comunicaciones entre la Aplicación y nuestros servidores de validación se realizan mediante conexiones cifradas modernas. Implementamos medidas de seguridad administrativas y técnicas para proteger tus datos de sincronización contra accesos no autorizados, alteraciones o divulgación.</p>
+
+                    <h2>6. Retención y Eliminación de Datos</h2>
+                    <p>Puedes eliminar el historial de pagos almacenado localmente en cualquier momento borrando los datos de la aplicación desde los ajustes de tu dispositivo Android.</p>
+                    <p>Si deseas que eliminemos tu registro de licencia (Device ID) y el historial sincronizado de nuestros servidores, puedes solicitar la eliminación permanente enviándonos una solicitud a los canales de contacto detallados al final de esta política.</p>
+
+                    <h2>7. Cambios a esta Política</h2>
+                    <p>Nos reservamos el derecho de actualizar esta Política de Privacidad ocasionalmente para reflejar cambios legales, técnicos o comerciales. Te notificaremos a través de la Aplicación si realizamos un cambio significativo que afecte tus derechos de privacidad.</p>
+
+                    <h2>8. Contacto</h2>
+                    <p>Si tienes dudas, preguntas técnicas o inquietudes sobre esta Política de Privacidad o sobre cómo AudioPago maneja tus datos, puedes comunicarte con nosotros en cualquier momento:</p>
+                    <ul>
+                        <li><strong>Sitio Web:</strong> <a href="https://lltech.me">https://lltech.me</a></li>
+                        <li><strong>Correo de Soporte:</strong> sbraithwaite@lltech.me </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-text">
+                    &copy; 2026 LLTech. Todos los derechos reservados.<br>
+                    Documento preparado para cumplimiento en Google Play Protect y marco normativo.
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
